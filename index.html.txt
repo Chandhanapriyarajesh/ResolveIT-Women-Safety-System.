@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>ResolveIT Login</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<h1>ResolveIT Complaint Management System</h1>
+
+<div class="login-box">
+
+<h2>Select Login Role</h2>
+
+<button onclick="login('user')">User Login</button>
+
+<button onclick="login('admin')">Admin Login</button>
+
+<button onclick="login('safety')">Safety Department Login</button>
+
+</div>
+
+<script src="js/script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+<link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<h2>Backend Workflow Visualization</h2>
+
+<ul>
+
+<li>Total Registered Users: 120</li>
+<li>Total Complaints Stored: 45</li>
+<li>Resolved Today: 6</li>
+<li>Pending Resolution: 12</li>
+
+</ul>
+
+<h3>Complaint Lifecycle</h3>
+
+<p>
+
+User → Admin → Safety Dept → Resolution → Notification
+
+</p>
+
+<h3>Department Distribution</h3>
+
+<ul>
+
+<li>Safety Dept: 25</li>
+<li>Transport: 10</li>
+<li>Public Services: 10</li>
+
+</ul>
+
+</body>
+
+</html>

@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+<link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<h2>Safety Department Panel</h2>
+
+<h3>Assigned Complaints</h3>
+
+<ul>
+
+<li>Complaint ID: RES101</li>
+<li>Status: Under Review</li>
+
+</ul>
+
+<select>
+
+<option>Under Review</option>
+<option>In Progress</option>
+<option>Resolved</option>
+
+</select>
+
+<textarea placeholder="Officer Remarks"></textarea>
+
+<button>Update Status</button>
+
+</body>
+
+</html>

@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+<link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<h2>Admin Dashboard</h2>
+
+<h3>Complaint Overview</h3>
+
+<ul>
+
+<li>Total Complaints: 45</li>
+<li>Pending: 12</li>
+<li>Assigned: 20</li>
+<li>Resolved: 13</li>
+
+</ul>
+
+<h3>Assign Department</h3>
+
+<select>
+
+<option>Safety Department</option>
+<option>Transport Department</option>
+<option>Public Services</option>
+
+</select>
+
+<select>
+
+<option>Low Priority</option>
+<option>Medium Priority</option>
+<option>High Priority</option>
+<option>Emergency</option>
+
+</select>
+
+<button>Assign Complaint</button>
+
+<a href="analytics.html">
+
+<button>View Backend Analytics</button>
+
+</a>
+
+</body>
+
+</html>

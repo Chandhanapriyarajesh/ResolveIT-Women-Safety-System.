@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+<link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<h2>User Complaint Portal</h2>
+
+<form>
+
+<input placeholder="Complaint Title">
+
+<select>
+
+<option>Harassment</option>
+<option>Safety Issue</option>
+<option>Public Disturbance</option>
+
+</select>
+
+<textarea placeholder="Complaint Description"></textarea>
+
+<input placeholder="Location">
+
+<input type="file">
+
+<button>Submit Complaint</button>
+
+</form>
+
+<h3>Complaint Status Tracker</h3>
+
+<ul>
+
+<li>Complaint Submitted</li>
+<li>Admin Review</li>
+<li>Assigned to Safety Dept</li>
+<li>Inspection in Progress</li>
+<li>Resolved</li>
+
+</ul>
+
+</body>
+
+</html>

@@ -1,0 +1,11 @@
+function login(role)
+{
+if(role=="user")
+window.location="user.html";
+
+if(role=="admin")
+window.location="admin.html";
+
+if(role=="safety")
+window.location="safety.html";
+}
